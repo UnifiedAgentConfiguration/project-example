@@ -3,24 +3,27 @@ apiVersion: devforge@v0.0.1
 id: project-example
 name: Project Example
 
-organization: devforge                                     # from ~/.agentctl/organizations.yaml
-
 agents:
   - codex
   - claude-code
 
 marketplaces:
   - type: github
+    source: bechte/devforge-marketplace-dummy
+    agentctl: true
+    plugins: false
+  - type: github
     source: DietrichGebert/ponytail
-    ref: v5.3.3                                            # optional parameter
-#   sparse: .agents/plugins                                # optional parameter
+    ref: v5.3.3
+  - type: github
+    source: GoogleChrome/modern-web-guidance
 
 project:
   repository:
     type: github
     source: bechte/devforge-project-dummy
 
-  environmentVariables:                                    # optional segment
+  environmentVariables:
     - key: DISABLE_TELEMETRY
       value: 1
     - key: DISABLE_ERROR_REPORTING
@@ -39,6 +42,7 @@ project:
 
   plugins:
     - id: ponytail@ponytail
+    - id: modern-web-guidance@googlechrome
 
   skills:
     - type: github
