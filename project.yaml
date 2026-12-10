@@ -18,7 +18,7 @@ marketplaces:
 project:
   repository:
     type: github
-    source: bechte/devforge-project-example
+    source: bechte/devforge-project-dummy
 
   environmentVariables:                                    # optional segment
     - key: DISABLE_TELEMETRY
