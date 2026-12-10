@@ -10,8 +10,6 @@ agents:
   - claude-code
 
 marketplaces:
-  - type: local
-    source: ../devforge-workspace-example
   - type: github
     source: DietrichGebert/ponytail
     ref: v5.3.3                                            # optional parameter
