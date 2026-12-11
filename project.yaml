@@ -1,5 +1,5 @@
 kind: project
-apiVersion: devforge@v0.0.1
+apiVersion: uac@v1.0.0
 id: project-example
 name: Project Example
 
@@ -9,7 +9,7 @@ agents:
 
 marketplaces:
   - type: github
-    source: bechte/devforge-marketplace-dummy
+    source: UnifiedAgentConfiguration/marketplace-dummy
     agentctl: true
     plugins: false
   - type: github
@@ -21,7 +21,7 @@ marketplaces:
 project:
   repository:
     type: github
-    source: bechte/devforge-project-dummy
+    source: UnifiedAgentConfiguration/project-dummy
 
   environmentVariables:
     - key: DISABLE_TELEMETRY
@@ -38,7 +38,6 @@ project:
   specification:
     path: openspec
     type: openspec
-    version: 1.15.0
 
   plugins:
     - id: ponytail@ponytail
